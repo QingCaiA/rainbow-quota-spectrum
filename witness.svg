@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 354" width="900" height="354" role="img" aria-labelledby="caption description">
+  <title id="caption">The 27-vertex witness for exponent 7/6</title>
+  <desc id="description">Three centres joined in a path. At each centre two arms of two triangles extend vertically. After removing leaves only the three centres remain. The two horizontal bridges are then charged the same colour.</desc>
+  <rect width="900" height="354" rx="14" fill="#f7f6f0"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#162f42">
+    <text x="38" y="38" font-size="15" font-weight="600" letter-spacing="1.4">THE 27-VERTEX GRAPH</text>
+    <text x="542" y="38" font-size="15" font-weight="600" letter-spacing="1.4">AFTER ONE ROUND</text>
+    <path d="M 505 25 V 329" stroke="#bec9c5"/>
+    <g stroke-linejoin="round" stroke-width="3.5">
+      <path d="M 105 181 H 417" fill="none" stroke="#c2572d"/>
+      <path d="M 105 181 L 61 154 L 105 126 Z M 105 126 L 149 99 L 105 71 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="61" cy="154" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="149" cy="99" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="105" cy="71" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="105" cy="126" r="7" fill="#296460"/>
+      <path d="M 105 181 L 61 208 L 105 236 Z M 105 236 L 149 263 L 105 291 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="61" cy="208" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="149" cy="263" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="105" cy="291" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="105" cy="236" r="7" fill="#296460"/>
+      <circle cx="105" cy="181" r="9" fill="#162f42"/>
+      <path d="M 261 181 L 217 154 L 261 126 Z M 261 126 L 305 99 L 261 71 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="217" cy="154" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="305" cy="99" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="261" cy="71" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="261" cy="126" r="7" fill="#296460"/>
+      <path d="M 261 181 L 217 208 L 261 236 Z M 261 236 L 305 263 L 261 291 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="217" cy="208" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="305" cy="263" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="261" cy="291" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="261" cy="236" r="7" fill="#296460"/>
+      <circle cx="261" cy="181" r="9" fill="#162f42"/>
+      <path d="M 417 181 L 373 154 L 417 126 Z M 417 126 L 461 99 L 417 71 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="373" cy="154" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="461" cy="99" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="417" cy="71" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="417" cy="126" r="7" fill="#296460"/>
+      <path d="M 417 181 L 373 208 L 417 236 Z M 417 236 L 461 263 L 417 291 Z" stroke="#296460" fill="#e3efec"/>
+      <circle cx="373" cy="208" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="461" cy="263" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="417" cy="291" r="5.5" fill="#ffffff" stroke="#296460" stroke-width="2.6"/>
+      <circle cx="417" cy="236" r="7" fill="#296460"/>
+      <circle cx="417" cy="181" r="9" fill="#162f42"/>
+      <path d="M 569 181 H 833" fill="none" stroke="#c2572d"/>
+    </g>
+    <g fill="#162f42"><circle cx="569" cy="181" r="9"/><circle cx="701" cy="181" r="9"/><circle cx="833" cy="181" r="9"/></g>
+    <g font-size="18" text-anchor="middle" fill="#a54524" font-style="italic"><text x="635" y="164">j</text><text x="767" y="164">j</text></g>
+    <g font-size="16" text-anchor="middle"><text x="256" y="329">6 arms of length 2</text><text x="700" y="220">Two bridges, one colour</text><text x="700" y="329">No surviving triangle edge</text></g>
+  </g>
+</svg>
+
