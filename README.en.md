@@ -1,6 +1,8 @@
-# Every reciprocal increment with denominator at least four
+# Rainbow quota exponents for connected graphs of degeneracy two
 
 [Chinese paper](PAPER.md) · [Theorem map](CLAIMS.md) · [Prior work](PRIORITY.md) · [Lean transcript](verification/check.txt)
+
+Paths with attached triangle chains supply every even denominator from six onward in the exponent $1+1/d$. Combined with the previously known cases, the construction covers all integer denominators of at least four.
 
 For every integer $d\ge4$ there is a **fixed connected graph of degeneracy exactly two** whose rainbow quota threshold has order $k^{1+1/d}$. The thresholds for larger denominators are asymptotically smaller, with ratio tending to zero. See [fixed](Rainbow/Spectrum96.lean#L106) and [separation](Rainbow/Spectrum96.lean#L128).
 
